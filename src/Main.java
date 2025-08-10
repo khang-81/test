@@ -5,6 +5,7 @@ public class Main {
         int a = 4;
         boolean b = true;
         String c = "helloo";
+        System.out.printf("Hello world!");
 
     }
 }
